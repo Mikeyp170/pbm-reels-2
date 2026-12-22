@@ -1,0 +1,8 @@
+STOP. This folder is the live PBM website (pbmedit.com) and its videos.
+
+Leads have these links in their DMs and emails. If a page or video is removed and published, their link breaks.
+On Dec 17-18, 2026 a cleanup did exactly that to 14 shop pages.
+
+- Do not delete pages or videos to save space.
+- To retire a page, turn it into a redirect to pbmedit.com.
+- The live copy is on GitHub, so deleting this folder does not take the site down, but the tools that publish pages need it.
